@@ -1,0 +1,48 @@
+# Build output
+build/
+build-*/
+out/
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.a
+
+# NEVER commit Pac-Man ROM / PROM data - bring your own set you legally own
+*.zip
+*.rom
+*.bin
+puckman/
+pacman/
+pm1_*
+*.6e
+*.6f
+*.6h
+*.6j
+*.6k
+*.6m
+*.6n
+*.6p
+*.5e
+*.5f
+*.5h
+*.5j
+*.7f
+*.4a
+roms/
+_work/
+
+# Recompiled game C is a derivative of the original - never commit it
+generated/
+
+# Captures / scratch
+*.bmp
+
+# Editor / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
